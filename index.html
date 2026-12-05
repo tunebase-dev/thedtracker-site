@@ -2,44 +2,144 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The D Tracker: 45-Day Morning Health Log</title>
-  <meta name="description" content="A private 45-day program for tracking morning erectile health on iPhone. Two-tap logging, trends, and a PDF for your doctor. No account, no cloud.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The D Tracker: a private 45-day morning health program for iPhone</title>
+  <meta name="description" content="Two taps each morning. In 45 days, see what is changing, what lines up with better mornings, and bring your doctor a clean report. Free, private, no account.">
+  <meta name="theme-color" content="#0F1A26">
+  <link rel="canonical" href="https://thedtracker.app/">
+  <meta property="og:title" content="The D Tracker">
+  <meta property="og:description" content="A private 45-day morning health program for iPhone. Free, no account, nothing leaves your phone.">
+  <meta property="og:image" content="https://thedtracker.app/img/og.png">
+  <meta property="og:url" content="https://thedtracker.app/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="apple-itunes-app" content="app-id=6843004787">
   <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<main>
-  <header><img src="icon.png" alt=""><a href="./">The D Tracker</a></header>
+<body class="home">
 
-  <span class="pill">Stored only on your iPhone</span>
-  <h1>Know where your health is heading.</h1>
-  <p class="lede">Morning erections are one of the earliest signals of cardiovascular and hormonal health. The D Tracker turns a few seconds a day into 45 days of real data you can act on.</p>
-  <a class="cta" href="#download">Download on the App Store</a>
+<!-- The divider: 45 days that fill as you read. It is the page's only chrome. -->
+<aside class="spine" aria-hidden="true">
+  <span class="spine-label spine-label--guess">Guessing</span>
+  <span class="spine-label spine-label--know">Knowing</span>
+  <div class="spine-ticks"></div>
+  <span class="spine-day">Day <b>1</b></span>
+</aside>
 
-  <div class="shots">
-    <img src="shots/01-today.png" alt="Today screen with the 45-day program card">
-    <img src="shots/02-insights.png" alt="Trends with pattern insights">
-    <img src="shots/04-report.png" alt="Doctor report export">
-    <img src="shots/06-dark.png" alt="Dark mode">
-  </div>
+<main class="stage">
 
-  <div class="card">
-    <h2>Two taps a day</h2>
-    <p>Answer one question each morning. Add firmness, sleep, stress, alcohol and notes when you want more detail.</p>
-    <h2>Patterns, explained</h2>
-    <p>See whether better sleep, lower stress or alcohol-free days line up with better mornings, with every insight labeled as app-generated.</p>
-    <h2>Ready for your doctor</h2>
-    <p>Export a clean PDF of your logs and averages, and share it yourself through the iOS share sheet.</p>
-    <h2>Private by design</h2>
-    <p>No account, no server, no analytics. Everything stays on your device, behind Face ID if you want.</p>
-  </div>
+  <section class="pair pair--hero">
+    <div class="guess">
+      <a class="mark" href="./"><img src="icon.png" alt="" width="36" height="36">The D Tracker</a>
+      <p class="guess-line guess-line--hero">It's probably nothing. Probably stress.</p>
+    </div>
+    <div class="know">
+      <div class="hero-copy">
+        <h1>Find out in <em>45&nbsp;days</em>.</h1>
+        <p class="lede">Two taps each morning. See what is changing, what lines up with better mornings, and bring your doctor a report.</p>
+        <a class="cta" href="https://apps.apple.com/app/id6843004787">Get it free</a>
+        <p class="fine">Free on iPhone. No account.</p>
+      </div>
+      <div class="hero-phone" data-depth>
+        <div class="hero-glow"></div>
+        <img class="phone" src="img/06-dark.webp" alt="The D Tracker's Today screen: 45-day program card on day 29, a 7-day streak and this week's review." width="720" height="1564">
+      </div>
+    </div>
+  </section>
 
-  <p id="download" style="margin-top:32px">The D Tracker is a personal tracking tool and does not provide medical advice or diagnosis.</p>
+  <section class="pair" id="sample">
+    <div class="guess">
+      <p class="guess-line">You can't remember last Tuesday, let alone last month.</p>
+    </div>
+    <div class="know">
+      <h2>Tap your last seven mornings.</h2>
+      <p>This is the card the app keeps for you. Tap a day to cycle yes, partial, no. It's a sample: nothing here is saved or sent.</p>
 
-  <footer>
-    <a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a>
-  </footer>
+      <div class="card" role="group" aria-labelledby="card-title">
+        <div class="card-top">
+          <div>
+            <p class="card-title" id="card-title">45-Day Program</p>
+            <p class="card-sub">Day <span data-out="day">7</span> of 45</p>
+          </div>
+          <p class="card-big"><span data-out="day">7</span><small>/ 45</small></p>
+        </div>
+        <div class="card-bar"><i style="transform:scaleX(0.156)"></i></div>
+        <div class="card-bar-labels"><span>Start</span><span><span data-out="left">38</span> days left</span><span>Day 45</span></div>
+        <dl class="card-stats">
+          <div><dt>Streak</dt><dd data-out="streak">0</dd></div>
+          <div><dt>Days logged</dt><dd data-out="logged">0</dd></div>
+          <div><dt>Log rate</dt><dd data-out="rate">0%</dd></div>
+        </dl>
+        <div class="week" data-week></div>
+      </div>
+      <p class="sample-result" aria-live="polite" data-result>Your week is empty. Tap a day.</p>
+    </div>
+  </section>
+
+  <section class="pair">
+    <div class="guess">
+      <p class="guess-line">Was it the drinks? The sleep? That deadline?</p>
+    </div>
+    <div class="know know--media">
+      <div class="copy">
+        <h2>See what lines up with better mornings.</h2>
+        <p>After about a week of logs, the app compares your sleep, stress and alcohol with how your mornings went. Every pattern says how many days it is based on.</p>
+      </div>
+      <img class="phone phone--small" src="img/02-insights.webp" alt="Trends screen showing pattern insights about sleep, stress and alcohol, each with the number of days it is based on." width="720" height="1564" loading="lazy">
+    </div>
+  </section>
+
+  <section class="pair">
+    <div class="guess">
+      <p class="guess-line">It's an awkward thing to bring up.</p>
+    </div>
+    <div class="know know--media know--flip">
+      <div class="copy">
+        <h2>Bring your doctor the numbers.</h2>
+        <p>Export a clean PDF of your entries and averages for any date range, then share it yourself from the iOS share sheet.</p>
+      </div>
+      <img class="phone phone--small" src="img/04-report.webp" alt="Doctor report screen with a date range and a PDF preview of entries and averages." width="720" height="1564" loading="lazy">
+    </div>
+  </section>
+
+  <section class="pair">
+    <div class="guess">
+      <p class="guess-line">And who else would see this?</p>
+    </div>
+    <div class="know">
+      <h2>Nobody. It stays on your iPhone.</h2>
+      <ul class="facts">
+        <li>No account and no sign-in.</li>
+        <li>No server, no analytics, no ads.</li>
+        <li>Optional Face ID lock. The app hides itself in the app switcher.</li>
+        <li>Data leaves only if you share the report.</li>
+      </ul>
+      <p class="aside"><a href="privacy.html">Read the privacy policy</a></p>
+    </div>
+  </section>
+
+  <section class="close" data-close>
+    <div class="close-inner">
+      <div class="close-know">
+        <h2>Start tomorrow morning.</h2>
+        <p>Answer one question when you wake up. After 45 days you have your own numbers.</p>
+        <a class="cta" href="https://apps.apple.com/app/id6843004787">Get it free</a>
+        <p class="fine">Free on iPhone, iOS 17 or later.</p>
+      </div>
+      <div class="close-guess" aria-hidden="true">
+        <p class="guess-line">It's probably nothing.</p>
+      </div>
+    </div>
+  </section>
+
 </main>
+
+<footer class="foot">
+  <p>The D Tracker is a personal tracking tool. It is not a medical device and does not give medical advice or a diagnosis. Talk to a healthcare professional about any symptoms or concerns.</p>
+  <nav><a href="privacy.html">Privacy</a><a href="support.html">Support</a><span>© 2026 OB DATA LLC</span></nav>
+</footer>
+
+<script src="site.js" defer></script>
 </body>
 </html>
